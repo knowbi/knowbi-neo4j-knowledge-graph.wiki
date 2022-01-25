@@ -1,0 +1,2 @@
+# Database Model
+![](blob:https://knowbi.atlassian.net/130a8195-d993-46da-9542-b958b5a3e356#media-blob-url=true&id=78920cc9-11bb-47d3-a596-f10d7529f671&collection=contentId-2134179843&contextId=2134179843&mimeType=image%2Fpng&name=database_graph%20(1).png&size=89358&height=864&width=1087&alt=)
