@@ -14,7 +14,7 @@
   <tr><td><b>Brief description of the solution</b></td><td>A modular framework needs to be built to allow data from a variety of sources to be connected in one overarching Neo4j graph. This graph needs to be updated frequently, ideally on each commit, and needs to be run a number of queries for anomaly detection, trends analysis. Based on these queries, on or more alarms may need to be raised. </td></tr>
 </table>
 
-##Concept
+## Concept
 Data lineage includes the data origin, what happens to it and where it moves over time. Data lineage gives visibility while greatly simplifying the ability to trace errors back to the root cause in a data analytics process.[wikipedia]
 
 * Build lineage graph: 
